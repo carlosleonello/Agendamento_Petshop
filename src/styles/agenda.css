@@ -1,0 +1,72 @@
+.agenda {
+    max-width: 54.4375rem;
+    margin-inline: auto;
+    margin-top: 2rem;
+}
+
+.agenda-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.agenda-header h1 {
+    font: var(--title);
+    color: var(--content-primary);
+}
+
+.agenda-header p {
+    font: var(--pm);
+    color: var(--content-secondary);
+    margin-top: 0.25rem;
+}
+
+.agenda-date {
+    display: flex;
+    align-items: center;
+    position: relative;
+
+    width: 10.75rem;
+    height: 3rem;
+    padding: 0.75rem;
+
+    border: 1px solid var(--border-primary);
+    border-radius: 0.5rem;
+    background-color: transparent;
+}
+
+.agenda-date input {
+    flex: 1;
+    min-width: 0;
+
+    padding: 0;
+    border: none;
+    background-color: transparent;
+
+    font: var(--pm);
+    color: var(--content-secondary);
+}
+
+.agenda-date input::-webkit-calendar-picker-indicator {
+    position: absolute;
+    right: 0.75rem;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 1.5rem;
+    height: 1.5rem;
+    margin: 0;
+    padding: 0;
+
+    opacity: 0;
+    cursor: pointer;
+}
+
+.date-arrow {
+    filter: brightness(0) invert(1);
+    pointer-events: none;
+}
+
+.date-calendar {
+    margin-right: 0.625rem;
+}
