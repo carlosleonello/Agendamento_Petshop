@@ -1,0 +1,87 @@
+.period {
+    margin-top: 2rem;
+    background-color: var(--background-tertiary);
+    border-radius: 0.625rem;
+    overflow: hidden;
+}
+
+.period-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 1.25rem;
+    border-bottom: 1px solid var(--border-divisor);
+}
+
+.period-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.period-heading img {
+    width: 1.25rem;
+    height: 1.25rem;
+    flex-shrink: 0;
+}
+
+.period-heading h2 {
+    font: var(--ll);
+    color: var(--content-primary);
+}
+
+.period-hours {
+    font: var(--ll);
+    color: var(--content-secondary);
+}
+
+.period-list {
+    list-style: none;
+    padding: 1.25rem;
+}
+
+.period + .period {
+    margin-top: 0.75rem;
+}
+
+.appointment {
+    display: grid;
+    grid-template-columns: auto 1fr 1fr auto;
+    align-items: center;
+    column-gap: 1.1875rem;
+    font: var(--ps);
+    color: var(--content-secondary);
+
+    min-height: 3rem;
+    padding-left: 0.75rem;
+    padding-right: 1.21875rem;
+}
+
+.appointment time {
+    font: var(--lm);
+    color: var(--content-primary);
+    white-space: nowrap;
+}
+
+.appointment-client strong {
+    font-weight: 700;
+    color: var(--content-primary);
+}
+
+.appointment-remove {
+    border: none;
+    background: transparent;
+
+    font: var(--link);
+    color: var(--content-tertiary);
+    cursor: pointer;
+}
+
+.appointment-remove:hover {
+    color: var(--content-primary);
+    text-decoration: underline;
+}
+
+.appointment + .appointment {
+    border-top: 1px solid var(--border-divisor);
+}
