@@ -1,0 +1,21 @@
+.new-appointment {
+    width: 13.625rem;
+    height: 3rem;
+    position: fixed;
+    right: 1.875rem;
+    bottom: 2.0625rem;
+
+    background-color: var(--content-brand);
+    border: none;
+    border-radius: 0.5rem;
+
+    font: var(--ll);
+    color: #050505;
+    text-transform: uppercase;
+
+    cursor: pointer;
+}
+
+.new-appointment:hover {
+    background-color: var(--background-highlights);
+}
