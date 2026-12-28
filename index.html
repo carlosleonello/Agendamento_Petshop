@@ -13,6 +13,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <script type="module" src="index.js"></script>
+
     <div class="logo">
         <img src="./src/assets/Dog-Duotone--Streamline-Phosphor.svg" alt="Ícone Logo">
         <span>MUNDO PET</span>
@@ -106,5 +108,67 @@
 
     <button type="button" class="new-appointment" id="new-appointment">Novo agendamento</button>
 
+    <dialog id="appointment-modal" class="appointment-modal" aria-labelledby="appointment-title">
+        <button type="button" class="modal-close" id="close-appointment" aria-label="Fechar agendamento">&times;</button>
+    <h2 id="appointment-title">Agende um atendimento</h2>
+    <p>Preencha os dados do cliente para realizar o agendamento:</p>
+
+    <form id="appointment-form">
+        <div class="form-field">
+            <label for="tutor-name">Nome do tutor</label>
+            <div class="input-wrapper">
+                <img src="./src/assets/User--Streamline-Solar.svg" alt="">
+            <input type="text" id="tutor-name" name="tutorName" placeholder="Digite seu nome" required autofocus>
+            </div>
+        </div>
+
+        <div class="form-field">
+            <label for="pet-name">Nome do pet</label>
+            <div class="input-wrapper">
+                <img src="./src/assets/Pet-Paw--Streamline-Core.svg" alt="">
+            <input type="text" id="pet-name" name="petName" placeholder="Digite o nome do pet" required>
+            </div>
+        </div>
+
+        <div class="form-field">
+            <label for="phone">Telefone</label>
+            <div class="input-wrapper">
+                <img src="./src/assets/Phone--Streamline-Solar.svg" alt="">
+            <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000" required>
+            </div>
+        </div>
+
+        <div class="form-field">
+            <label for="service">Descrição do serviço</label>
+            <textarea class="service-description" id="service" name="service" placeholder="Descreva o serviço" required></textarea>
+        </div>
+
+        <div class="form-row">
+            <div class="form-field">
+                <label for="appointment-date">Data</label>
+
+                <div class="agenda-date">
+                    <img class="date-calendar" src="./src/assets/Calendar-Minimalistic--Streamline-Solar.svg" alt="">
+                    <input type="date" name="date" id="appointment-date" required>
+                    <img class="date-arrow" src="./src/assets/Icon.svg" alt="">
+                </div>
+            </div>
+
+            <div class="form-field">
+                <label for="appointment-time">Hora</label>
+                <div class="agenda-date">
+                    <img class="date-calendar" src="./src/assets/Clock-Circle--Streamline-Solar.svg" alt="">
+                    <input type="time" id="appointment-time" name="time" required>
+                    <img class="date-arrow" src="./src/assets/Icon.svg" alt="">
+                </div>
+            </div>
+        </div>
+
+        <button type="submit" class="appointment-submit">
+            Agendar
+        </button>
+
+    </form>
+    </dialog>
 </body>
 </html>

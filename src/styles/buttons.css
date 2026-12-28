@@ -16,6 +16,23 @@
     cursor: pointer;
 }
 
-.new-appointment:hover {
+.new-appointment:hover, .appointment-submit:hover {
     background-color: var(--background-highlights);
+}
+
+.appointment-submit {
+    width: 7.6875rem;
+    height: 3rem;
+
+    background-color: var(--content-brand);
+    border: none;
+    border-radius: 0.5rem;
+
+    font: var(--ll);
+    color: #050505;
+    text-transform: uppercase;
+    cursor: pointer;
+
+    justify-self: end;
+    margin-top: 0.375rem;
 }
