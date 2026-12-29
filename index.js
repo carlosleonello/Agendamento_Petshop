@@ -10,7 +10,8 @@ const afternoonList = document.getElementById("afternoon-list")
 const nightList = document.getElementById("night-list")
 const today = dayjs().format("YYYY-MM-DD")
 const todayLabel = dayjs().format("DD/MM")
-const appointments = []
+const savedAppointments = localStorage.getItem("petshop-appointments")
+const appointments = JSON.parse(savedAppointments || "[]")
 const phoneInput = document.getElementById("phone")
 const appointmentTime = document.getElementById("appointment-time")
 const requiredTextInputs = document.querySelectorAll("#tutor-name, #pet-name, #service")
@@ -76,10 +77,10 @@ appointmentForm.addEventListener("submit", function (event) {
 
     appointments.push(appointment)
     
+    saveAppointments()
     renderAppointments()
 
     appointmentForm.reset()
-
     appointmentModal.close()
 })
 
@@ -164,6 +165,7 @@ function removeAppointment(id) {
 
     appointments.splice(index, 1)
 
+    saveAppointments()
     renderAppointments()
 }
 
@@ -200,3 +202,9 @@ requiredTextInputs.forEach(function (input) {
         }
     })
 })
+
+function saveAppointments() {
+    localStorage.setItem("petshop-appointments", JSON.stringify(appointments))
+}
+
+renderAppointments()
