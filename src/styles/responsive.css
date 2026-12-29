@@ -1,0 +1,79 @@
+@media (max-width: 48rem) {
+    .agenda {
+        margin-top: 1.3125rem;
+        padding: 0 1.25rem 8.75rem;
+    }
+
+    .agenda-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+
+    .appointment {
+        grid-template-columns: auto minmax(0, 1fr);
+        padding-bottom: 0.75rem;
+        padding-top: 1rem;
+        grid-template-areas: 
+        "time client"
+        "service service"
+        "remove remove";
+    }
+
+    .appointment time {
+        grid-area: time;
+    }
+
+    .appointment-client {
+        grid-area: client;
+    }
+
+    .appointment-remove {
+        grid-area: remove;
+        justify-self: end;
+    }
+
+    .new-appointment-bar {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+
+        display: flex;
+        justify-content: center;
+        padding: 1rem 1.25rem;
+
+        background-color: var(--background-tertiary);
+        z-index: 1;
+    }
+
+    .new-appointment {
+        position: static;
+    }
+
+    .period-list {
+        padding-top: 0;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .appointment-modal {
+        width: 21.875rem;
+        max-width: calc(100% - 2.5rem);
+        max-height: calc(100dvh - 2.5rem);
+
+        padding: 2.5rem 1.25rem;
+        overflow-y: auto;
+    }
+
+    #appointment-form {
+        gap: 1rem;
+    }
+
+    .appointment-submit {
+        margin-top: 0.75rem;
+    }
+}
