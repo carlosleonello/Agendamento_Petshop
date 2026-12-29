@@ -13,6 +13,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
     <script type="module" src="index.js"></script>
 
     <div class="logo">
@@ -43,14 +44,7 @@
                 <span class="period-hours">09h-12h</span>
             </header>
 
-            <ul class="period-list">
-                <li class="appointment">
-                    <time datetime="09:00">09:00</time>
-                    <p class="appointment-client"><strong>Thor</strong> / Fernanda Costa</p>
-                    <p class="appointment-service">Vacinação</p>
-                    <button type="button" class="appointment-remove">Remover agendamento</button>
-                </li>
-            </ul>
+            <ul class="period-list" id="morning-list"></ul>
         </section>
 
         <section class="period">
@@ -62,28 +56,7 @@
                 <span class="period-hours">13h-18h</span>
             </header>
 
-            <ul class="period-list">
-                <li class="appointment">
-                    <time datetime="13:00">13:00</time>
-                    <p class="appointment-client"><strong>Mel</strong> / João Souza</p>
-                    <p class="appointment-service">Corte de Unhas</p>
-                    <button type="button" class="appointment-remove">Remover agendamento</button>
-                </li>
-
-                <li class="appointment">
-                    <time datetime="14:00">14:00</time>
-                    <p class="appointment-client"><strong>Bella</strong> / Pedro Martins</p>
-                    <p class="appointment-service">Aplicação de Anti-pulgas</p>
-                    <button type="button" class="appointment-remove">Remover agendamento</button>
-                </li>
-
-                  <li class="appointment">
-                    <time datetime="15:00">15:00</time>
-                    <p class="appointment-client"><strong>Simba</strong> / Juliana Rocha</p>
-                    <p class="appointment-service">Tosa Higiênica</p>
-                    <button type="button" class="appointment-remove">Remover agendamento</button>
-                </li>
-            </ul>
+            <ul class="period-list" id="afternoon-list"></ul>
         </section>
 
         <section class="period">
@@ -95,14 +68,7 @@
                 <span class="period-hours">19h-21h</span>
             </header>
 
-            <ul class="period-list">
-                <li class="appointment">
-                    <time datetime="20:00">20:00</time>
-                    <p class="appointment-client"><strong>Max</strong> / Camila Santos</p>
-                    <p class="appointment-service">Limpeza de Dentes</p>
-                    <button type="button" class="appointment-remove">Remover agendamento</button>
-                </li>
-            </ul>
+            <ul class="period-list" id="night-list"></ul>
         </section>
     </main>
 
@@ -174,5 +140,20 @@
 
     </form>
     </dialog>
+
+    <template id="appointment-template">
+        <li class="appointment">
+            <time></time>
+            <p class="appointment-client">
+                <strong></strong> / <span></span>
+            </p>
+
+            <p class="appointment-service"></p>
+
+            <button type="button" class="appointment-remove">
+                Remover agendamento
+            </button>
+        </li>
+    </template>
 </body>
 </html>
