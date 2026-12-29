@@ -135,3 +135,7 @@
 
     cursor: pointer;
 }
+
+.agenda-date:hover:not(:focus-within), .input-wrapper:hover:not(:focus-within), .service-description:hover:not(:focus-within) {
+    border-color: var(--border-secondary);
+}
